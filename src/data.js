@@ -18,7 +18,7 @@ export const PROJECTS = [
   {
     title: 'CareerLens — AI Career Assistant',
     img: careerLens,
-    badges: ['AI-Powered'],
+    badges: ['Live','AI-Powered'],
     desc: 'End-to-end AI platform: upload resume + paste job description → get match score, skill gaps, learning roadmap, and tailored interview Q&A — all powered by Gemini API with prompt engineering.',
     stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Gemini API', 'SCSS'],
     links: [
